@@ -1,0 +1,100 @@
+{
+  "facil": [
+    {
+      "pergunta": "Em algoritmos, dizemos que a ordem dos fatores altera o produto. Imagine que você está ensinando um robô a trocar uma lâmpada. Explique por que a ordem exata das instruções é fundamental para que o robô complete a tarefa com sucesso, e não apenas o conjunto de instruções em si.",
+      "exemplos_respostas": [
+        "Se o robô tentar rosquear a lâmpada nova antes de tirar a velha, a tarefa falha. A ordem importa porque cada passo prepara o terreno para o próximo.",
+        "O robô não tem bom senso. Se eu disser 'solte a lâmpada' antes de 'suba na escada', ele vai soltar a lâmpada no chão. A sequência garante que a lógica faça sentido físico.",
+        "Uma ordem errada pode causar acidentes ou erros fatais no programa. Desligar a energia depois de tocar nos fios, por exemplo, é uma sequência desastrosa.",
+        "Mesmo que o resultado fosse possível com outra ordem, a sequência lógica geralmente define o caminho mais rápido e com menos desperdício de energia para o robô.",
+        "Para que um algoritmo seja confiável, ele precisa produzir sempre o mesmo resultado. A sequência fixa garante que, toda vez que o robô rodar o programa, a lâmpada será trocada corretamente."
+      ]
+    },
+    {
+      "pergunta": "Uma das características obrigatórias de um algoritmo é ser \"finito\". Explique, com suas palavras, o que significa um algoritmo ser finito e qual seria a consequência prática para um computador se um algoritmo violasse essa regra (ou seja, se fosse infinito).",
+      "exemplos_respostas": [
+        "Ser finito significa que o algoritmo tem um número contado de passos e eventualmente para. Se não fosse assim, o computador ficaria preso na mesma tarefa para sempre.",
+        "Se o algoritmo não for finito, ele entra no que chamamos de 'loop infinito'. O computador para de responder aos outros comandos porque está ocupado repetindo a mesma coisa sem parar.",
+        "Um algoritmo infinito consumiria toda a bateria ou memória do computador tentando resolver algo que não tem fim, tornando a máquina inútil para o usuário.",
+        "Programamos para obter respostas. Se o algoritmo nunca termina, ele nunca nos entrega a resposta que precisamos. Portanto, ser finito é essencial para a utilidade do código.",
+        "Diferente de um sistema operacional que roda o tempo todo, um algoritmo específico (como somar dois números) precisa começar, processar e terminar para liberar o computador para a próxima tarefa."
+    ]
+    },
+    {
+      "pergunta": "Um Algoritmo é uma \"sequência de passos\" para resolver um problema e que a Lógica serve para \"organizar o pensamento\". Pense em uma tarefa simples do dia a dia, como \"fazer um sanduíche\". Baseado no que você leu, por que é importante definir uma ordem lógica (primeiro pegar o pão, depois passar a manteiga, depois colocar o recheio...) em vez de apenas listar os ingredientes desordenadamente?",
+      "exemplos_respostas": [
+        "Porque se a ordem estiver errada, o objetivo não é alcançado. Se eu tentar comer o sanduíche antes de montá-lo, não funciona. A ordem lógica garante que o resultado final seja o esperado.",
+        "A lógica serve para organizar as ideias. Definir a ordem ajuda a não esquecer nenhum passo importante e torna a tarefa clara, tanto para mim quanto para o computador.",
+        "Algumas coisas dependem das outras. Eu não consigo passar manteiga no pão se eu não tiver tirado o pão do pacote primeiro. A 'sequência lógica' respeita essas necessidades.",
+        "O algoritmo serve para explicar a solução. Se eu misturar os passos, a explicação fica confusa e quem for seguir as instruções (seja uma pessoa ou um computador) vai se perder.",
+        "Seguir uma ordem lógica evita que a gente faça coisas inúteis ou tenha que refazer o trabalho. É uma forma de resolver o problema de maneira eficiente, sem erros."
+      ]
+    }
+  ],
+
+  "medio": [
+    {
+      "pergunta": "Imagine que você precisa criar um algoritmo para um \"Sistema de Média Escolar\" que recebe notas, calcula a média e diz se o aluno foi aprovado. \nExplique: Por que dividir esse problema em pequenas partes (ex: 1. Ler notas, 2. Calcular média, 3. Verificar aprovação) torna o programa mais confiável e facilita a \"Depuração\" (correção de erros) do que tentar escrever tudo em um único bloco de código gigante?",
+      "exemplos_respostas": [
+        "Quando dividimos o problema, se o cálculo da média estiver errado, sabemos exatamente onde olhar (na parte de cálculo). Se o código fosse um bloco único gigante, teríamos que ler tudo para achar um erro matemático simples, o que é muito mais difícil.",
+        "Resolver um problema de cada vez permite que o programador foque toda a atenção naquela tarefa específica. Tentar resolver a entrada de dados e a lógica de aprovação ao mesmo tempo causa confusão mental e aumenta a chance de esquecer regras importantes.",
+        "Com o problema dividido, posso testar se a parte de 'Ler notas' funciona sozinha antes de nem sequer pensar em como calcular a média. Isso garante que cada 'tijolo' da construção esteja sólido antes de colocar o próximo.",
+        "Se eu separar a lógica de 'Calcular Média', posso usar esse mesmo pedaço de código para calcular a média de outra turma ou disciplina no futuro. Se estiver tudo misturado, o código serve apenas para aquela situação específica e nada mais.",
+        "Programas mudam. Se a escola mudar a regra de aprovação (ex: média 7 para 6), com o código dividido, eu só preciso alterar a parte 3 (Verificar aprovação). Num código misturado, eu correria o risco de estragar a parte de leitura de notas ao tentar mexer na regra de aprovação."
+      ]
+    },
+    {
+      "pergunta": "Um estudante escreveu um algoritmo perfeito em Pseudocódigo no papel. Explique: Por que esse código é \"invisível\" para o computador? O que falta no Pseudocódigo que obriga o programador a reescrever tudo em uma Linguagem de Programação (como Javascript ou C) para que a máquina consiga executar a tarefa?",
+      "exemplos_respostas": [
+        "O computador não tem intuição ou bom senso. No Pseudocódigo, podemos escrever 'calcule a média', e um humano entende. Para o computador, isso é vago. A Linguagem de Programação elimina qualquer ambiguidade, fornecendo comandos exatos que correspondem a operações eletrônicas específicas.",
+        "O Pseudocódigo não tem regras gramaticais estritas (sintaxe). Posso escrever 'Ler X' ou 'Receber X' e dá no mesmo. O computador, porém, só obedece a um conjunto restrito de palavras-chave padronizadas. Se a instrução não seguir a regra exata da linguagem, o computador não a reconhece.",
+        "O computador fala apenas linguagem de máquina (binário). As Linguagens de Programação possuem ferramentas (compiladores) que traduzem os comandos do inglês para binário. O Pseudocódigo não tem esse tradutor; ele é apenas um rascunho para humanos, sem ligação direta com o hardware.",
+        "No Pseudocódigo, focamos apenas na lógica (o 'que' fazer), ignorando detalhes técnicos chatos como 'alocação de memória' ou 'tipagem de variáveis'. A Linguagem de Programação exige que esses detalhes sejam definidos para que o processador saiba exatamente como manipular os dados.",
+        "O Pseudocódigo é como a planta baixa desenhada pelo arquiteto: mostra onde ficam os quartos, mas você não pode morar no papel. A Linguagem de Programação é a construção física com tijolos e canos. O computador precisa da construção real (código executável) para funcionar, não apenas do desenho da ideia."
+      ]
+    },
+    {
+      "pergunta": "Como o raciocínio lógico auxilia na depuração de um código? Descreva um exemplo.",
+      "exemplos_respostas": [
+        "Ajuda a testar hipóteses sobre onde o problema ocorre seguindo o fluxo lógico do programa.",
+        "Permite verificar cada condição que leva a um erro e identificar quando ela falha.",
+        "Facilita a análise do caminho percorrido pelo código, comparando o que deveria acontecer com o que realmente acontece.",
+        "Auxilia na criação de testes que isolam partes do código para verificar seu comportamento.",
+        "Ajuda a detectar inconsistências entre lógica planejada e lógica implementada."
+      ]
+    }
+  ],
+
+  "dificil": [
+    {
+      "pergunta": "Explique como você estruturaria a solução de um problema de lógica com várias restrições, descrevendo como representaria estados, regras e ações.",
+      "exemplos_respostas": [
+        "Representaria cada estado como a situação completa atual; regras definiriam as condições válidas; ações seriam transições permitidas.",
+        "Usaria uma estrutura de grafo onde estados são nós e ações são arestas, e validaria cada movimento com base nas restrições.",
+        "Criaria uma lista de regras obrigatórias e usaria essas regras para filtrar o que pode ou não ser feito a cada etapa.",
+        "Modelaria estados como tuplas com variáveis e permitiria apenas ações que não violassem nenhuma restrição lógica.",
+        "Aplicaria uma busca que rejeita estados inválidos imediatamente, garantindo apenas transições permitidas."
+      ]
+    },
+    {
+      "pergunta": "A validade de um argumento depende da relação entre premissas e conclusão. Explique como verificar se um argumento é válido usando um exemplo criado por você.",
+      "exemplos_respostas": [
+        "Para verificar validade, analiso se a conclusão segue necessariamente das premissas. Ex: 'Todo carro tem rodas. Meu veículo é um carro. Logo, meu veículo tem rodas.'",
+        "Verifico se é impossível as premissas serem verdadeiras e a conclusão falsa ao mesmo tempo.",
+        "Avalio a estrutura lógica do argumento, independentemente do assunto. Ex: 'Se está chovendo, a rua molha. Está chovendo. Logo, a rua molha.'",
+        "Testo o argumento com tabelas verdade para verificar consistência.",
+        "Uso contraexemplos para testar invalidade; se não existe contraexemplo lógico, o argumento é válido."
+      ]
+    },
+    {
+      "pergunta": "Escolha uma técnica de busca e explique como aplicá-la para resolver um problema com várias etapas e escolhas possíveis.",
+      "exemplos_respostas": [
+        "A busca em largura explora estados por camadas, garantindo encontrar o caminho mais curto entre início e objetivo.",
+        "A busca em profundidade desce ao máximo antes de voltar, útil quando o espaço de busca é grande mas soluções profundas são prováveis.",
+        "A busca heurística usa estimativas para priorizar caminhos que parecem mais promissores, reduzindo o esforço.",
+        "O backtracking testa sequências de ações e retorna ao ponto anterior quando encontra uma violação.",
+        "A busca A* combina custo já percorrido e estimado, permitindo encontrar soluções eficientes com boa performance."
+      ]
+    }
+  ]
+}
